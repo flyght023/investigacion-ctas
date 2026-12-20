@@ -1,0 +1,12 @@
+market,contract,notional_pct_nav
+SP500,ES Dec26,47.5
+WTI,CL Dec26,20.1
+MSCI_EM,MSCI EM Dec26,13.9
+Gold,GC Dec26,5.9
+JPY,JPY Dec26,-1.8
+MSCI_EAFE,EAFE Dec26,-10.4
+US30Y,US Long Bond Dec26,-20.3
+EUR,Euro FX Dec26,-73.8
+US10Y,US 10yr Note Dec26,-84.3
+US2Y,US 2yr Note Dec26,-100.8
+Treasury_Bill,Collateral,75.5

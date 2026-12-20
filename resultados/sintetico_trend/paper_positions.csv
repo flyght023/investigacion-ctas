@@ -1,0 +1,6 @@
+date,market,contract,contracts,raw_target,stop_signal_units,open_mark_eur,initial_capital_at_stop_eur,open_profit_at_risk_eur,reason
+2020-10-30,BOND,BOND15,0,0,,0.0,0.0,0.0,hold
+2020-10-30,ENERGY,ENERGY15,0,0,,0.0,0.0,0.0,hold
+2020-10-30,EQ,EQ15,0,0,,0.0,0.0,0.0,hold
+2020-10-30,FX,FX15,0,0,,0.0,0.0,0.0,hold
+2020-10-30,METAL,METAL15,0,0,,0.0,0.0,0.0,hold

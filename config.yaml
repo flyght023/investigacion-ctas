@@ -1,0 +1,19 @@
+{
+  "top_down": {
+    "method": "ridge", "window": 60, "half_life": 30, "rebalance": 5,
+    "ridge": 0.1, "l1_ratio": 0.25, "publication_lag": 1,
+    "target_vol": null, "asset_cap": 0.5, "gross_cap": 2.0,
+    "turnover_smoothing": 0.2, "cost_bps": 3.0
+  },
+  "trend": {
+    "entry": 200, "exit": 80, "atr_window": 40, "stop_model": "atr",
+    "stop_atr": 4.0, "barrier_sessions": 20, "hit_probability": 0.15,
+    "initial_risk": 0.005, "add_atr": 2.0, "max_tranches": 4,
+    "profit_credit": 0.5, "trade_risk_cap": 0.02, "gross_cap": 4.0,
+    "margin_cap": 0.30, "sector_stop_cap": 0.04, "portfolio_stop_cap": 0.10,
+    "portfolio_vol_cap": 0.25, "risk_window": 60,
+    "roll_days": 7, "fee_eur": 1.5, "slippage_ticks": 1.0,
+    "partial_exits": true
+  },
+  "capital_eur": 250000
+}
